@@ -1,0 +1,35 @@
+{
+  "name": "task_manager_cli_coda",
+  "version": "1.0.0",
+  "description": "Projet TypeScript CLI pour la gestion de tâches.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "start": "node --enable-source-maps dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "typescript",
+    "cli",
+    "tasks"
+  ],
+  "author": "Léo Chappart",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lchappart/TaskManagerCli.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
